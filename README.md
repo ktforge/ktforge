@@ -38,6 +38,7 @@ Built while working through Codecademy's Full-Stack Engineer path. Every web pro
 
 ### Back-End Projects
 
+- **Best of Baseball Awards:** PostgreSQL queries on 150 years of MLB data that hand out awards like heaviest team, biggest payroll, and lowest cost per win, using multi-table joins, aggregates, subqueries, and HAVING · [Code](https://github.com/ktforge/best-of-baseball)
 - **Movie Database:** PostgreSQL database of my favorite movies, built step by step with tables, inserts, filtered queries, new columns, backfilled data, and a UNIQUE constraint · [Code](https://github.com/ktforge/movie-database)
 - **Conference Schedule:** SQLite script that tracks talks for a tech conference, creating the sessions table and then adding, renaming, assigning rooms to, and canceling talks · [Code](https://github.com/ktforge/conference-schedule)
 - **Quote Keeper:** Express app built with test-driven development, where you submit a quote and it renders back through a Handlebars view, tested with Mocha, Chai, SuperTest, and jsdom · [Code](https://github.com/ktforge/quote-keeper)

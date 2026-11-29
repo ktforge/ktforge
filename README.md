@@ -38,6 +38,7 @@ Built while working through Codecademy's Full-Stack Engineer path. Every web pro
 
 ### Back-End Projects
 
+- **Swagger Order API:** Express API for managing online orders, designed first as an OpenAPI 3.0 contract in Swagger Editor with documented endpoints, request bodies, and a reusable schema, then built route by route and tested with curl · [Code](https://github.com/ktforge/swagger-order-api)
 - **Vet Clinic Database:** PostgreSQL database designed from scratch for a small animal vet clinic, planned with an ERD and built as 7 tables covering one-to-one, one-to-many, and many-to-many relationships, then revised with ALTER TABLE and CHECK constraints after testing · [Code](https://github.com/ktforge/vet-clinic-database)
 - **Bytes of China:** PostgreSQL schema for a restaurant's menu and reviews pages, with one-to-one, one-to-many, and many-to-many relationships, primary and foreign keys, joins, and a subquery · [Code](https://github.com/ktforge/bytes-of-china)
 - **Best of Baseball Awards:** PostgreSQL queries on 150 years of MLB data that hand out awards like heaviest team, biggest payroll, and lowest cost per win, using multi-table joins, aggregates, subqueries, and HAVING · [Code](https://github.com/ktforge/best-of-baseball)

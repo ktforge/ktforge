@@ -53,6 +53,10 @@ Built while working through Codecademy's Full-Stack Engineer path. Every web pro
 - **Message Mixer:** Node command line program that scrambles messages with three ciphers, built around a reusable encryption module · [Code](https://github.com/ktforge/message-mixer)
 - **Find Your Hat:** terminal maze game with random fields, WASD controls, and a breadth-first search check that every field can be won · [Code](https://github.com/ktforge/find-your-hat)
 
+### Full-Stack Projects
+
+- **RESTful Restaurants:** React restaurant list connected to an Express API, with REST endpoints for starring and unstarring restaurants and editing comments, plus 404 checks and a 409 for duplicate stars · [Code](https://github.com/ktforge/restful-restaurants)
+
 ### Other projects
 
 - **Credit Card Checker:** finds invalid card numbers and their issuers using the Luhn algorithm · [Code](https://github.com/ktforge/credit-card-checker)

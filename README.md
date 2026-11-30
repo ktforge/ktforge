@@ -55,6 +55,7 @@ Built while working through Codecademy's Full-Stack Engineer path. The front-end
 
 ### Full-Stack Projects
 
+- **To-Do List:** MVC to-do app with a React view, an Express controller, and a PostgreSQL model, using parameterized SQL queries and form data parsed with formidable · [Code](https://github.com/ktforge/to-do-list)
 - **RESTful Restaurants:** React restaurant list connected to an Express API, with REST endpoints for starring and unstarring restaurants and editing comments, plus 404 checks and a 409 for duplicate stars · [Code](https://github.com/ktforge/restful-restaurants)
 
 ### Other projects

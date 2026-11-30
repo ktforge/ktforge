@@ -8,7 +8,7 @@ Two iOS apps live on the App Store, a web app in production, and a commercial Af
 
 ## Projects
 
-Built while working through Codecademy's Full-Stack Engineer path. Every web project below has a live site.
+Built while working through Codecademy's Full-Stack Engineer path. The front-end projects have live sites. The back-end and full-stack projects run locally, so they link to the code.
 
 ### Front-End Projects
 

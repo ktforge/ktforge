@@ -38,6 +38,7 @@ Built while working through Codecademy's Full-Stack Engineer path. The front-end
 
 ### Back-End Projects
 
+- **Securing School Data:** PostgreSQL security project for a hacked school database with least privilege roles and groups, default deny connection rules over SSL, and hardcoded API keys moved into .env with dotenv · [Code](https://github.com/ktforge/securing-school-data)
 - **E-Commerce REST API:** Express and PostgreSQL back end for an online store with registration, Passport login, product browsing, carts, and a checkout transaction, designed first with an ERD and OpenAPI contract and documented with Swagger UI · [Code](https://github.com/ktforge/ecommerce-rest-api)
 - **Swagger Order API:** Express API for managing online orders, designed first as an OpenAPI 3.0 contract in Swagger Editor with documented endpoints, request bodies, and a reusable schema, then built route by route and tested with curl · [Code](https://github.com/ktforge/swagger-order-api)
 - **Vet Clinic Database:** PostgreSQL database designed from scratch for a small animal vet clinic, planned with an ERD and built as 7 tables covering one-to-one, one-to-many, and many-to-many relationships, then revised with ALTER TABLE and CHECK constraints after testing · [Code](https://github.com/ktforge/vet-clinic-database)

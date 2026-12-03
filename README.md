@@ -38,6 +38,7 @@ Built while working through Codecademy's Full-Stack Engineer path. The front-end
 
 ### Back-End Projects
 
+- **Acme Bank:** Node and Express banking app I secured against XSS, SQL injection, path traversal, and negative transfers using helmet, locked down session cookies, express-validator, and parameterized queries, then cleaned up with ESLint · [Code](https://github.com/ktforge/acme-bank)
 - **Securing School Data:** PostgreSQL security project for a hacked school database with least privilege roles and groups, default deny connection rules over SSL, and hardcoded API keys moved into .env with dotenv · [Code](https://github.com/ktforge/securing-school-data)
 - **E-Commerce REST API:** Express and PostgreSQL back end for an online store with registration, Passport login, product browsing, carts, and a checkout transaction, designed first with an ERD and OpenAPI contract and documented with Swagger UI · [Code](https://github.com/ktforge/ecommerce-rest-api)
 - **Swagger Order API:** Express API for managing online orders, designed first as an OpenAPI 3.0 contract in Swagger Editor with documented endpoints, request bodies, and a reusable schema, then built route by route and tested with curl · [Code](https://github.com/ktforge/swagger-order-api)
